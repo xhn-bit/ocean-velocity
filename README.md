@@ -4,9 +4,17 @@
 
 > **English overview** — Ocean Velocity is a Unity boat-racing project built on Boat Attack. It adds a branching tidal course, sector timing, a physics-driven rival, and a complete race flow from boat customization to results.
 
-![Ocean Velocity 人机竞速实机画面，含计时、门点与 AI 进度](docs/media/03-race.png)
+![Ocean Velocity 人机竞速实机截图，绿色玩家艇旁是蓝色 AI 对手](docs/media/ai-race.png)
 
-[船身配色截图](docs/media/02-paint.png) · [赛道分岔流程图](docs/media/race-flow.png)
+[实机动图](#实机动图) · [船身配色](docs/media/02-paint.png) · [赛道分岔图](docs/media/race-flow.png)
+
+## 实机动图
+
+约 8 秒的实机录制。蓝色 AI 从右侧发车，右上角显示它的过门进度。绿色玩家艇随后加速穿过第一道门，并朝下一道门转向。
+
+![与蓝色 AI 并排发车、通过第一道门并转向的实机动图](docs/media/ai-race-demo.gif)
+
+[查看过门后的 HUD 截图](docs/media/03-race.png)
 
 ## 游戏玩法
 
